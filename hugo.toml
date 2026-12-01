@@ -2,3 +2,28 @@ baseURL = ''
 locale = 'en-us'
 title = 'Hello World'
 theme = 'PaperMod'
+
+[params]
+  defaultTheme = 'auto'
+  ShowShareButtons = false
+
+  [params.profileMode]
+    enabled = true
+    title = 'Your Name'
+    subtitle = 'Short bio placeholder — what you do and what this site is about.'
+    imageUrl = '/images/profile.jpg'
+    imageWidth = 140
+    imageHeight = 140
+    imageTitle = 'Profile photo'
+
+    [[params.profileMode.buttons]]
+      name = 'Docs'
+      url = '/docs/'
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/YOUR_HANDLE'
+
+  [[params.socialIcons]]
+    name = 'linkedin'
+    url = 'https://www.linkedin.com/in/YOUR_HANDLE'
